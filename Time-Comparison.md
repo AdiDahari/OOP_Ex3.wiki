@@ -11,3 +11,6 @@ as you can see, Network X lib's methods are extremely fast relatively to the sel
 ![](https://user-images.githubusercontent.com/71274563/104436232-073fa900-5596-11eb-8d3b-00bbc1142f72.jpeg)
 
 ![](https://user-images.githubusercontent.com/71274563/104436307-1cb4d300-5596-11eb-93a0-32d5f2e3e2b3.jpeg)
+
+![cco](https://user-images.githubusercontent.com/71274563/104491386-d59d0100-55da-11eb-8c04-dec8001e10d2.jpeg)
+
