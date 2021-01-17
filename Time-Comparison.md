@@ -1,4 +1,9 @@
 The following graphs shows the differences between same methods running on 2 environments: Python and Java.
+All tests performed on the following hardware:
+* OS Name: Microsoft Windows 10 Pro( x64-based PC )
+* Processor: Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz, 2304 Mhz, 4 Core(s), 8 Logical Processor(s)
+* Installed Physical Memory (RAM): 12.0 GB
+
 ### Python:
 * self implementation.
 * Network X lib.
